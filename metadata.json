@@ -1,0 +1,6 @@
+{
+  "name": "Info AI World",
+  "description": "Smart AI Search Engine, Real-time News Aggregator & YouTube Trends Summarizer powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
